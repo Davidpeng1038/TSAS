@@ -1,0 +1,20 @@
+{
+  "title": "DMVA: A Spatial Algorithm for Auditing Geographic Transferability in GeoAI Deployment — reproduction code and data",
+  "description": "Code and data to reproduce the figures and tables of the manuscript \"DMVA: A Spatial Algorithm for Auditing Geographic Transferability in GeoAI Deployment\" (ACM Transactions on Spatial Algorithms and Systems, manuscript V2.1).",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Peng, Shih-Che",
+      "affiliation": "Department of Computer Science and Engineering, Tatung University, Taipei, Taiwan"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "GeoAI",
+    "geographic transferability",
+    "spatial cross-validation",
+    "area of applicability",
+    "DMVA"
+  ]
+}

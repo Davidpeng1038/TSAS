@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "DMVA: A Spatial Algorithm for Auditing Geographic Transferability in GeoAI Deployment — reproduction code and data"
+type: software
+authors:
+  - family-names: Peng
+    given-names: Shih-Che
+    affiliation: "Department of Computer Science and Engineering, Tatung University, Taipei, Taiwan"
+license: MIT
+repository-code: "https://github.com/Davidpeng1038/TSAS"
+version: 1.0.0
+date-released: 2026-12-16
