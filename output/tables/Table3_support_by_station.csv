@@ -1,0 +1,807 @@
+station,method,k,MAPE,R2,k_used,bias
+Banqiao Station,Oracle level correction,-1,0.28067,0.15439,,
+Banqiao Station,Level shift,0,0.49296,-2.7968,0.0,-0.43152
+Banqiao Station,EB shrinkage,0,0.49296,-2.7968,0.0,-0.43152
+Banqiao Station,F3 multiplicative correction,0,0.49314,-2.76229,0.0,-0.43238
+Banqiao Station,Local mean,0,0.49443,-3.01488,0.0,-0.41968
+Banqiao Station,Weighted retraining (w = 10),0,0.49296,-2.7968,0.0,-0.43152
+Banqiao Station,GPBoost (untuned)^a,0,0.65585,-5.70824,0.0,-0.59556
+Banqiao Station,Level shift,10,0.26647,0.06258,10.0,0.02752
+Banqiao Station,EB shrinkage,10,0.26759,-0.03537,10.0,-0.01551
+Banqiao Station,F3 multiplicative correction,10,0.26275,0.0947,10.0,0.02623
+Banqiao Station,Local mean,10,0.29122,-0.10013,10.0,0.04098
+Banqiao Station,Weighted retraining (w = 10),10,0.27972,-0.26648,10.0,-0.08721
+Banqiao Station,GPBoost (untuned)^a,10,0.36135,-0.87765,10.0,-0.06542
+Banqiao Station,Level shift,30,0.26708,-0.01792,30.0,-0.00885
+Banqiao Station,EB shrinkage,30,0.26833,-0.05585,30.0,-0.02294
+Banqiao Station,F3 multiplicative correction,30,0.26546,-0.02431,30.0,-0.03257
+Banqiao Station,Local mean,30,0.29088,-0.1441,30.0,0.02049
+Banqiao Station,Weighted retraining (w = 10),30,0.25904,-0.00442,30.0,-0.05785
+Banqiao Station,GPBoost (untuned)^a,30,0.30318,-0.25985,30.0,0.04566
+Banqiao Station,Level shift,100,0.26759,0.09602,100.0,0.04744
+Banqiao Station,EB shrinkage,100,0.26725,0.08849,100.0,0.04253
+Banqiao Station,F3 multiplicative correction,100,0.26294,0.05316,100.0,0.00132
+Banqiao Station,Local mean,100,0.29677,-0.02705,100.0,0.09029
+Banqiao Station,Weighted retraining (w = 10),100,0.24744,0.18183,100.0,0.00497
+Banqiao Station,GPBoost (untuned)^a,100,0.32064,-0.36785,100.0,0.05094
+Banqiao Station,Level shift,300,0.26658,0.0681,300.0,0.03052
+Banqiao Station,EB shrinkage,300,0.26652,0.06521,300.0,0.02893
+Banqiao Station,F3 multiplicative correction,300,0.2632,0.04057,300.0,-0.00499
+Banqiao Station,Local mean,300,0.29325,-0.05751,300.0,0.06584
+Banqiao Station,Weighted retraining (w = 10),300,0.23601,0.27124,300.0,0.01046
+Banqiao Station,GPBoost (untuned)^a,300,0.31168,-0.25299,300.0,0.00759
+Central Park Station,Oracle level correction,-1,0.22462,0.2796,,
+Central Park Station,Level shift,0,0.21688,0.21949,0.0,-0.03957
+Central Park Station,EB shrinkage,0,0.21688,0.21949,0.0,-0.03957
+Central Park Station,F3 multiplicative correction,0,0.19522,0.2202,0.0,-0.03222
+Central Park Station,Local mean,0,0.36216,-0.03016,0.0,0.25961
+Central Park Station,Weighted retraining (w = 10),0,0.21688,0.21949,0.0,-0.03957
+Central Park Station,GPBoost (untuned)^a,0,0.56968,-1.15576,0.0,0.21384
+Central Park Station,Level shift,10,0.22628,0.19043,10.0,-0.07166
+Central Park Station,EB shrinkage,10,0.22529,0.1933,10.0,-0.06875
+Central Park Station,F3 multiplicative correction,10,0.2032,0.19274,10.0,-0.05996
+Central Park Station,Local mean,10,0.2966,-0.06155,10.0,0.00625
+Central Park Station,Weighted retraining (w = 10),10,0.23592,0.16228,10.0,-0.07534
+Central Park Station,GPBoost (untuned)^a,10,0.50597,-0.60324,10.0,-0.06789
+Central Park Station,Level shift,30,0.21432,0.22954,30.0,-0.02668
+Central Park Station,EB shrinkage,30,0.21439,0.22923,30.0,-0.0271
+Central Park Station,F3 multiplicative correction,30,0.19979,0.20411,30.0,-0.04908
+Central Park Station,Local mean,30,0.30044,-0.02023,30.0,0.06984
+Central Park Station,Weighted retraining (w = 10),30,0.20414,0.21456,30.0,-0.05429
+Central Park Station,GPBoost (untuned)^a,30,0.57763,-0.87541,30.0,-0.04251
+Central Park Station,Level shift,100,0.21055,0.25223,100.0,0.00833
+Central Park Station,EB shrinkage,100,0.21057,0.25197,100.0,0.00786
+Central Park Station,F3 multiplicative correction,100,0.19781,0.21103,100.0,-0.04206
+Central Park Station,Local mean,100,0.30011,-0.02169,100.0,0.06681
+Central Park Station,Weighted retraining (w = 10),100,0.20443,0.2218,100.0,-0.04089
+Central Park Station,GPBoost (untuned)^a,100,0.47757,-0.47,100.0,0.11909
+Central Park Station,Level shift,300,0.21063,0.2514,300.0,0.00684
+Central Park Station,EB shrinkage,300,0.21064,0.25131,300.0,0.00668
+Central Park Station,F3 multiplicative correction,300,0.20278,0.19411,300.0,-0.05869
+Central Park Station,Local mean,300,0.30237,-0.01348,300.0,0.08553
+Central Park Station,Weighted retraining (w = 10),300,0.20745,0.19932,300.0,-0.04732
+Central Park Station,GPBoost (untuned)^a,300,0.59575,-1.33239,300.0,-0.21923
+Changhua Station,Oracle level correction,-1,0.26784,0.46048,,
+Changhua Station,Level shift,0,0.73903,-0.72587,0.0,0.72203
+Changhua Station,EB shrinkage,0,0.73903,-0.72587,0.0,0.72203
+Changhua Station,F3 multiplicative correction,0,0.66461,-0.52344,0.0,0.63977
+Changhua Station,Local mean,0,1.0737,-2.11533,0.0,1.05565
+Changhua Station,Weighted retraining (w = 10),0,0.73903,-0.72587,0.0,0.72203
+Changhua Station,GPBoost (untuned)^a,0,1.55777,-7.27953,0.0,1.49139
+Changhua Station,Level shift,10,0.28189,0.45143,10.0,0.14052
+Changhua Station,EB shrinkage,10,0.30281,0.42541,10.0,0.19443
+Changhua Station,F3 multiplicative correction,10,0.2188,0.29,10.0,0.06465
+Changhua Station,Local mean,10,0.35861,-0.06437,10.0,0.05643
+Changhua Station,Weighted retraining (w = 10),10,0.35072,0.37423,10.0,0.29878
+Changhua Station,GPBoost (untuned)^a,10,0.74696,-3.36635,10.0,-0.25032
+Changhua Station,Level shift,30,0.28081,0.45253,30.0,0.13702
+Changhua Station,EB shrinkage,30,0.28699,0.44558,30.0,0.15629
+Changhua Station,F3 multiplicative correction,30,0.21756,0.27687,30.0,0.04429
+Changhua Station,Local mean,30,0.35176,-0.12255,30.0,6e-05
+Changhua Station,Weighted retraining (w = 10),30,0.30509,0.37591,30.0,0.2099
+Changhua Station,GPBoost (untuned)^a,30,0.60567,-1.29566,30.0,0.1829
+Changhua Station,Level shift,100,0.2597,0.44419,100.0,0.01021
+Changhua Station,EB shrinkage,100,0.25965,0.44718,100.0,0.01741
+Changhua Station,F3 multiplicative correction,100,0.22647,0.21378,100.0,-0.02239
+Changhua Station,Local mean,100,0.35286,-0.11037,100.0,0.0105
+Changhua Station,Weighted retraining (w = 10),100,0.23931,0.43765,100.0,0.09269
+Changhua Station,GPBoost (untuned)^a,100,0.71622,-1.35261,100.0,0.34746
+Changhua Station,Level shift,300,0.25971,0.44416,300.0,0.01013
+Changhua Station,EB shrinkage,300,0.25966,0.4452,300.0,0.01255
+Changhua Station,F3 multiplicative correction,300,0.22393,0.22737,300.0,-0.01042
+Changhua Station,Local mean,300,0.35256,-0.11368,300.0,0.00761
+Changhua Station,Weighted retraining (w = 10),300,0.21601,0.3212,300.0,0.06135
+Changhua Station,GPBoost (untuned)^a,300,0.57829,-0.75073,300.0,-0.01052
+Chiayi Station,Oracle level correction,-1,0.23923,0.14776,,
+Chiayi Station,Level shift,0,0.27525,-0.06686,0.0,0.1969
+Chiayi Station,EB shrinkage,0,0.27525,-0.06686,0.0,0.1969
+Chiayi Station,F3 multiplicative correction,0,0.25596,0.09912,0.0,0.15858
+Chiayi Station,Local mean,0,0.38487,-0.65431,0.0,0.33093
+Chiayi Station,Weighted retraining (w = 10),0,0.27525,-0.06686,0.0,0.1969
+Chiayi Station,GPBoost (untuned)^a,0,0.53166,-2.91147,0.0,0.41485
+Chiayi Station,Level shift,10,0.23418,0.05684,10.0,-0.02955
+Chiayi Station,EB shrinkage,10,0.23455,0.0944,10.0,-0.00867
+Chiayi Station,F3 multiplicative correction,10,0.2122,-0.10561,10.0,-0.09749
+Chiayi Station,Local mean,10,0.25093,-0.56237,10.0,-0.13063
+Chiayi Station,Weighted retraining (w = 10),10,0.21486,-0.11534,10.0,-0.0777
+Chiayi Station,GPBoost (untuned)^a,10,0.43939,-3.64572,10.0,-0.37145
+Chiayi Station,Level shift,30,0.23663,-0.13734,30.0,-0.09837
+Chiayi Station,EB shrinkage,30,0.23563,-0.10352,30.0,-0.0887
+Chiayi Station,F3 multiplicative correction,30,0.21822,-0.34514,30.0,-0.14997
+Chiayi Station,Local mean,30,0.266,-0.76571,30.0,-0.16768
+Chiayi Station,Weighted retraining (w = 10),30,0.21192,-0.1696,30.0,-0.11587
+Chiayi Station,GPBoost (untuned)^a,30,0.33484,-1.0027,30.0,-0.09627
+Chiayi Station,Level shift,100,0.23634,-0.12794,100.0,-0.09574
+Chiayi Station,EB shrinkage,100,0.23602,-0.1176,100.0,-0.0928
+Chiayi Station,F3 multiplicative correction,100,0.21203,-0.09066,100.0,-0.09364
+Chiayi Station,Local mean,100,0.23823,-0.18103,100.0,-0.03457
+Chiayi Station,Weighted retraining (w = 10),100,0.20746,-0.08627,100.0,-0.11283
+Chiayi Station,GPBoost (untuned)^a,100,0.36679,-1.3722,100.0,-0.00881
+Chiayi Station,Level shift,300,0.2353,-0.09027,300.0,-0.08473
+Chiayi Station,EB shrinkage,300,0.23522,-0.08715,300.0,-0.08378
+Chiayi Station,F3 multiplicative correction,300,0.21173,-0.0451,300.0,-0.08125
+Chiayi Station,Local mean,300,0.24042,-0.13282,300.0,-0.01649
+Chiayi Station,Weighted retraining (w = 10),300,0.22018,-0.20203,300.0,-0.12463
+Chiayi Station,GPBoost (untuned)^a,300,0.37156,-1.77875,300.0,-0.25351
+Daan Forest Park Station,Oracle level correction,-1,0.29061,0.19175,,
+Daan Forest Park Station,Level shift,0,0.44014,-1.48978,0.0,-0.37897
+Daan Forest Park Station,EB shrinkage,0,0.44014,-1.48978,0.0,-0.37897
+Daan Forest Park Station,F3 multiplicative correction,0,0.76991,-5.06532,0.0,-0.76612
+Daan Forest Park Station,Local mean,0,0.70626,-4.57712,0.0,-0.69857
+Daan Forest Park Station,Weighted retraining (w = 10),0,0.44014,-1.48978,0.0,-0.37897
+Daan Forest Park Station,GPBoost (untuned)^a,0,0.69856,-4.25572,0.0,-0.67974
+Daan Forest Park Station,Level shift,10,0.26934,0.14242,10.0,0.05035
+Daan Forest Park Station,EB shrinkage,10,0.26734,0.07088,10.0,0.00019
+Daan Forest Park Station,F3 multiplicative correction,10,0.24595,0.32494,10.0,0.03335
+Daan Forest Park Station,Local mean,10,0.30088,-0.08068,10.0,0.04267
+Daan Forest Park Station,Weighted retraining (w = 10),10,0.24844,0.28154,10.0,-0.0415
+Daan Forest Park Station,GPBoost (untuned)^a,10,0.2676,0.23495,10.0,-0.01533
+Daan Forest Park Station,Level shift,30,0.27476,0.1724,30.0,0.08351
+Daan Forest Park Station,EB shrinkage,30,0.27129,0.1564,30.0,0.06398
+Daan Forest Park Station,F3 multiplicative correction,30,0.24625,0.3377,30.0,0.04738
+Daan Forest Park Station,Local mean,30,0.3114,-0.02773,30.0,0.08962
+Daan Forest Park Station,Weighted retraining (w = 10),30,0.25661,0.32154,30.0,0.05159
+Daan Forest Park Station,GPBoost (untuned)^a,30,0.2699,0.28402,30.0,0.06583
+Daan Forest Park Station,Level shift,100,0.27691,0.17861,100.0,0.09329
+Daan Forest Park Station,EB shrinkage,100,0.27551,0.17483,100.0,0.08712
+Daan Forest Park Station,F3 multiplicative correction,100,0.246,0.32992,100.0,0.03846
+Daan Forest Park Station,Local mean,100,0.31508,-0.01812,100.0,0.10236
+Daan Forest Park Station,Weighted retraining (w = 10),100,0.24083,0.36983,100.0,0.02937
+Daan Forest Park Station,GPBoost (untuned)^a,100,0.25378,0.1965,100.0,-0.01212
+Daan Forest Park Station,Level shift,300,0.27693,0.17866,300.0,0.09337
+Daan Forest Park Station,EB shrinkage,300,0.27645,0.17744,300.0,0.0913
+Daan Forest Park Station,F3 multiplicative correction,300,0.24599,0.32046,300.0,0.02905
+Daan Forest Park Station,Local mean,300,0.31918,-0.01041,300.0,0.11539
+Daan Forest Park Station,Weighted retraining (w = 10),300,0.21807,0.51852,300.0,0.02893
+Daan Forest Park Station,GPBoost (untuned)^a,300,0.25631,0.36791,300.0,0.01704
+Fu Jen University Station,Oracle level correction,-1,0.21038,0.30492,,
+Fu Jen University Station,Level shift,0,0.49996,-3.7156,0.0,-0.47882
+Fu Jen University Station,EB shrinkage,0,0.49996,-3.7156,0.0,-0.47882
+Fu Jen University Station,F3 multiplicative correction,0,0.4812,-3.3599,0.0,-0.46071
+Fu Jen University Station,Local mean,0,0.394,-2.44451,0.0,-0.33764
+Fu Jen University Station,Weighted retraining (w = 10),0,0.49996,-3.7156,0.0,-0.47882
+Fu Jen University Station,GPBoost (untuned)^a,0,0.39694,-2.52884,0.0,-0.29568
+Fu Jen University Station,Level shift,10,0.22787,0.24472,10.0,0.14786
+Fu Jen University Station,EB shrinkage,10,0.21175,0.30416,10.0,0.08722
+Fu Jen University Station,F3 multiplicative correction,10,0.17692,0.42248,10.0,0.04436
+Fu Jen University Station,Local mean,10,0.30067,-0.24346,10.0,0.23513
+Fu Jen University Station,Weighted retraining (w = 10),10,0.19089,0.23315,10.0,-0.04954
+Fu Jen University Station,GPBoost (untuned)^a,10,0.2455,-0.1804,10.0,0.07567
+Fu Jen University Station,Level shift,30,0.21424,0.2997,30.0,0.09966
+Fu Jen University Station,EB shrinkage,30,0.2104,0.30492,30.0,0.07971
+Fu Jen University Station,F3 multiplicative correction,30,0.18001,0.36834,30.0,-0.01069
+Fu Jen University Station,Local mean,30,0.2743,-0.07933,30.0,0.17616
+Fu Jen University Station,Weighted retraining (w = 10),30,0.19673,0.20322,30.0,-0.06071
+Fu Jen University Station,GPBoost (untuned)^a,30,0.25251,-0.24289,30.0,0.10024
+Fu Jen University Station,Level shift,100,0.20717,0.29697,100.0,0.05471
+Fu Jen University Station,EB shrinkage,100,0.20671,0.29294,100.0,0.04906
+Fu Jen University Station,F3 multiplicative correction,100,0.1864,0.30319,100.0,-0.04023
+Fu Jen University Station,Local mean,100,0.25912,-0.01299,100.0,0.12946
+Fu Jen University Station,Weighted retraining (w = 10),100,0.19503,0.22446,100.0,-0.06957
+Fu Jen University Station,GPBoost (untuned)^a,100,0.24626,-0.31093,100.0,-0.02102
+Fu Jen University Station,Level shift,300,0.20764,0.19668,300.0,-0.01208
+Fu Jen University Station,EB shrinkage,300,0.20782,0.19272,300.0,-0.01374
+Fu Jen University Station,F3 multiplicative correction,300,0.19451,0.22586,300.0,-0.06596
+Fu Jen University Station,Local mean,300,0.24591,-0.06093,300.0,0.02899
+Fu Jen University Station,Weighted retraining (w = 10),300,0.18163,0.37792,300.0,-0.01572
+Fu Jen University Station,GPBoost (untuned)^a,300,0.25823,-0.37321,300.0,-0.03182
+Gangshan Station,Oracle level correction,-1,0.16444,0.69091,,
+Gangshan Station,Level shift,0,0.19533,0.62209,0.0,0.14739
+Gangshan Station,EB shrinkage,0,0.19533,0.62209,0.0,0.14739
+Gangshan Station,F3 multiplicative correction,0,0.17644,0.69361,0.0,0.12406
+Gangshan Station,Local mean,0,0.44249,-0.60984,0.0,0.39703
+Gangshan Station,Weighted retraining (w = 10),0,0.19533,0.62209,0.0,0.14739
+Gangshan Station,GPBoost (untuned)^a,0,0.48024,-1.3093,0.0,0.43042
+Gangshan Station,Level shift,10,0.20181,0.40733,10.0,-0.12047
+Gangshan Station,EB shrinkage,10,0.1891,0.47961,10.0,-0.09592
+Gangshan Station,F3 multiplicative correction,10,0.1851,0.47992,10.0,-0.07731
+Gangshan Station,Local mean,10,0.31407,-0.4001,10.0,-0.07928
+Gangshan Station,Weighted retraining (w = 10),10,0.17507,0.53132,10.0,-0.02012
+Gangshan Station,GPBoost (untuned)^a,10,0.38118,-1.66424,10.0,-0.22098
+Gangshan Station,Level shift,30,0.185,0.50293,30.0,-0.08712
+Gangshan Station,EB shrinkage,30,0.18172,0.52206,30.0,-0.07949
+Gangshan Station,F3 multiplicative correction,30,0.17319,0.56267,30.0,-0.04838
+Gangshan Station,Local mean,30,0.31194,-0.2592,30.0,-0.03769
+Gangshan Station,Weighted retraining (w = 10),30,0.1712,0.54403,30.0,-0.03916
+Gangshan Station,GPBoost (untuned)^a,30,0.24326,0.15465,30.0,-0.00856
+Gangshan Station,Level shift,100,0.19278,0.45882,100.0,-0.10336
+Gangshan Station,EB shrinkage,100,0.19152,0.46593,100.0,-0.10085
+Gangshan Station,F3 multiplicative correction,100,0.18282,0.49563,100.0,-0.07226
+Gangshan Station,Local mean,100,0.31141,-0.19939,100.0,-0.0166
+Gangshan Station,Weighted retraining (w = 10),100,0.1711,0.52992,100.0,-0.05387
+Gangshan Station,GPBoost (untuned)^a,100,0.2665,-0.06103,100.0,-0.12541
+Gangshan Station,Level shift,300,0.19669,0.43668,300.0,-0.11093
+Gangshan Station,EB shrinkage,300,0.19624,0.43927,300.0,-0.11006
+Gangshan Station,F3 multiplicative correction,300,0.21498,0.27093,300.0,-0.13312
+Gangshan Station,Local mean,300,0.32553,-0.7396,300.0,-0.15593
+Gangshan Station,Weighted retraining (w = 10),300,0.17368,0.48945,300.0,-0.06572
+Gangshan Station,GPBoost (untuned)^a,300,0.33265,-0.71966,300.0,-0.19713
+Hsinchu Station,Oracle level correction,-1,0.20733,0.23265,,
+Hsinchu Station,Level shift,0,0.4224,-2.44969,0.0,-0.40481
+Hsinchu Station,EB shrinkage,0,0.4224,-2.44969,0.0,-0.40481
+Hsinchu Station,F3 multiplicative correction,0,0.41416,-2.37602,0.0,-0.396
+Hsinchu Station,Local mean,0,0.31447,-1.31183,0.0,-0.24675
+Hsinchu Station,Weighted retraining (w = 10),0,0.4224,-2.44969,0.0,-0.40481
+Hsinchu Station,GPBoost (untuned)^a,0,0.2877,-0.78862,0.0,-0.12057
+Hsinchu Station,Level shift,10,0.19748,0.1172,10.0,-0.02485
+Hsinchu Station,EB shrinkage,10,0.20379,0.02365,10.0,-0.05921
+Hsinchu Station,F3 multiplicative correction,10,0.18834,0.20605,10.0,-0.01949
+Hsinchu Station,Local mean,10,0.2267,-0.05158,10.0,0.02204
+Hsinchu Station,Weighted retraining (w = 10),10,0.30055,-0.93837,10.0,-0.22478
+Hsinchu Station,GPBoost (untuned)^a,10,0.28361,-0.74384,10.0,-0.06346
+Hsinchu Station,Level shift,30,0.19604,0.16113,30.0,-0.00367
+Hsinchu Station,EB shrinkage,30,0.19668,0.13569,30.0,-0.01654
+Hsinchu Station,F3 multiplicative correction,30,0.19408,0.13335,30.0,-0.04787
+Hsinchu Station,Local mean,30,0.2294,-0.0205,30.0,0.04661
+Hsinchu Station,Weighted retraining (w = 10),30,0.21335,-0.01633,30.0,-0.11999
+Hsinchu Station,GPBoost (untuned)^a,30,0.2532,-0.46119,30.0,-0.08367
+Hsinchu Station,Level shift,100,0.19762,0.11431,100.0,-0.02609
+Hsinchu Station,EB shrinkage,100,0.1981,0.10538,100.0,-0.02982
+Hsinchu Station,F3 multiplicative correction,100,0.20135,0.05537,100.0,-0.07216
+Hsinchu Station,Local mean,100,0.22669,-0.10281,100.0,-0.00534
+Hsinchu Station,Weighted retraining (w = 10),100,0.18594,0.19924,100.0,-0.08211
+Hsinchu Station,GPBoost (untuned)^a,100,0.22703,-0.11946,100.0,-0.07743
+Hsinchu Station,Level shift,300,0.19781,0.11078,300.0,-0.02758
+Hsinchu Station,EB shrinkage,300,0.19796,0.10779,300.0,-0.02883
+Hsinchu Station,F3 multiplicative correction,300,0.2008,0.06116,300.0,-0.0705
+Hsinchu Station,Local mean,300,0.22654,-0.09505,300.0,-0.00173
+Hsinchu Station,Weighted retraining (w = 10),300,0.17371,0.29787,300.0,-0.08041
+Hsinchu Station,GPBoost (untuned)^a,300,0.2311,-0.14394,300.0,-0.08189
+Hualien Station,Oracle level correction,-1,0.15755,0.44741,,
+Hualien Station,Level shift,0,0.22499,0.12977,0.0,0.18843
+Hualien Station,EB shrinkage,0,0.22499,0.12977,0.0,0.18843
+Hualien Station,F3 multiplicative correction,0,0.25939,-0.23357,0.0,0.23482
+Hualien Station,Local mean,0,0.43797,-1.43635,0.0,0.42681
+Hualien Station,Weighted retraining (w = 10),0,0.22499,0.12977,0.0,0.18843
+Hualien Station,GPBoost (untuned)^a,0,0.4143,-1.71348,0.0,0.32232
+Hualien Station,Level shift,10,0.15453,0.43725,10.0,-0.00181
+Hualien Station,EB shrinkage,10,0.15589,0.44577,10.0,0.01545
+Hualien Station,F3 multiplicative correction,10,0.1538,0.4687,10.0,0.00052
+Hualien Station,Local mean,10,0.24026,-0.01837,10.0,0.04483
+Hualien Station,Weighted retraining (w = 10),10,0.15287,0.50574,10.0,0.04566
+Hualien Station,GPBoost (untuned)^a,10,0.42946,-4.67567,10.0,0.21895
+Hualien Station,Level shift,30,0.15514,0.44307,30.0,0.0082
+Hualien Station,EB shrinkage,30,0.15572,0.44533,30.0,0.014
+Hualien Station,F3 multiplicative correction,30,0.1528,0.46277,30.0,-0.01055
+Hualien Station,Local mean,30,0.24023,-0.03157,30.0,0.03275
+Hualien Station,Weighted retraining (w = 10),30,0.14909,0.52083,30.0,0.03644
+Hualien Station,GPBoost (untuned)^a,30,0.30583,-0.82488,30.0,0.0949
+Hualien Station,Level shift,100,0.15774,0.44739,100.0,0.02827
+Hualien Station,EB shrinkage,100,0.15801,0.44731,100.0,0.02985
+Hualien Station,F3 multiplicative correction,100,0.15448,0.4707,100.0,0.00793
+Hualien Station,Local mean,100,0.24027,-0.0179,100.0,0.04533
+Hualien Station,Weighted retraining (w = 10),100,0.14973,0.51836,100.0,0.04367
+Hualien Station,GPBoost (untuned)^a,100,0.31402,-1.89216,100.0,-0.04566
+Hualien Station,Level shift,300,0.15637,0.44667,300.0,0.01925
+Hualien Station,EB shrinkage,300,0.15645,0.44677,300.0,0.01981
+Hualien Station,F3 multiplicative correction,300,0.1552,0.47115,300.0,0.01464
+Hualien Station,Local mean,300,0.2402,-0.02754,300.0,0.03612
+Hualien Station,Weighted retraining (w = 10),300,0.15721,0.51411,300.0,0.07746
+Hualien Station,GPBoost (untuned)^a,300,0.40079,-2.72148,300.0,0.16441
+Kaohsiung Station,Oracle level correction,-1,0.1793,0.60697,,
+Kaohsiung Station,Level shift,0,0.18455,0.41397,0.0,-0.07388
+Kaohsiung Station,EB shrinkage,0,0.18455,0.41397,0.0,-0.07388
+Kaohsiung Station,F3 multiplicative correction,0,0.1876,0.36923,0.0,-0.09384
+Kaohsiung Station,Local mean,0,0.31434,-0.0,0.0,0.1229
+Kaohsiung Station,Weighted retraining (w = 10),0,0.18455,0.41397,0.0,-0.07388
+Kaohsiung Station,GPBoost (untuned)^a,0,0.43655,-1.88407,0.0,0.02169
+Kaohsiung Station,Level shift,10,0.2088,0.20613,10.0,-0.1359
+Kaohsiung Station,EB shrinkage,10,0.20606,0.22806,10.0,-0.13028
+Kaohsiung Station,F3 multiplicative correction,10,0.23185,-0.00051,10.0,-0.17548
+Kaohsiung Station,Local mean,10,0.33728,-1.06308,10.0,-0.20669
+Kaohsiung Station,Weighted retraining (w = 10),10,0.20989,0.19817,10.0,-0.14244
+Kaohsiung Station,GPBoost (untuned)^a,10,0.33723,-0.86105,10.0,-0.12825
+Kaohsiung Station,Level shift,30,0.20032,0.27477,30.0,-0.11774
+Kaohsiung Station,EB shrinkage,30,0.19971,0.27983,30.0,-0.11633
+Kaohsiung Station,F3 multiplicative correction,30,0.20326,0.24007,30.0,-0.12641
+Kaohsiung Station,Local mean,30,0.30958,-0.36999,30.0,-0.0714
+Kaohsiung Station,Weighted retraining (w = 10),30,0.19137,0.35073,30.0,-0.11708
+Kaohsiung Station,GPBoost (untuned)^a,30,0.28387,-0.34551,30.0,-0.0485
+Kaohsiung Station,Level shift,100,0.18526,0.407,100.0,-0.0764
+Kaohsiung Station,EB shrinkage,100,0.18525,0.40707,100.0,-0.07638
+Kaohsiung Station,F3 multiplicative correction,100,0.19147,0.33738,100.0,-0.10247
+Kaohsiung Station,Local mean,100,0.30595,-0.16529,100.0,-0.00685
+Kaohsiung Station,Weighted retraining (w = 10),100,0.17768,0.43227,100.0,-0.10149
+Kaohsiung Station,GPBoost (untuned)^a,100,0.28613,-0.38276,100.0,-0.12658
+Kaohsiung Station,Level shift,300,0.18423,0.41716,300.0,-0.07272
+Kaohsiung Station,EB shrinkage,300,0.18423,0.41715,300.0,-0.07272
+Kaohsiung Station,F3 multiplicative correction,300,0.19302,0.32467,300.0,-0.10579
+Kaohsiung Station,Local mean,300,0.3078,-0.2933,300.0,-0.05005
+Kaohsiung Station,Weighted retraining (w = 10),300,0.17573,0.4384,300.0,-0.09595
+Kaohsiung Station,GPBoost (untuned)^a,300,0.33288,-0.75091,300.0,-0.00618
+Keelung Station,Oracle level correction,-1,0.22836,0.16184,,
+Keelung Station,Level shift,0,0.32011,-0.9491,0.0,-0.30365
+Keelung Station,EB shrinkage,0,0.32011,-0.9491,0.0,-0.30365
+Keelung Station,F3 multiplicative correction,0,0.45262,-2.05124,0.0,-0.44603
+Keelung Station,Local mean,0,0.28511,-0.01384,0.0,0.14508
+Keelung Station,Weighted retraining (w = 10),0,0.32011,-0.9491,0.0,-0.30365
+Keelung Station,GPBoost (untuned)^a,0,0.36789,-0.73186,0.0,0.06651
+Keelung Station,Level shift,10,0.2024,0.11469,10.0,0.00671
+Keelung Station,EB shrinkage,10,0.19956,0.07549,10.0,-0.02174
+Keelung Station,F3 multiplicative correction,10,0.22835,-0.1682,10.0,-0.06287
+Keelung Station,Local mean,10,0.23767,-0.0405,10.0,0.02682
+Keelung Station,Weighted retraining (w = 10),10,0.21421,-0.1118,10.0,-0.12169
+Keelung Station,GPBoost (untuned)^a,10,0.29052,-0.61526,10.0,-0.12195
+Keelung Station,Level shift,30,0.20345,0.12237,30.0,0.01356
+Keelung Station,EB shrinkage,30,0.2019,0.11053,30.0,0.00323
+Keelung Station,F3 multiplicative correction,30,0.22776,-0.14658,30.0,-0.05109
+Keelung Station,Local mean,30,0.2352,-0.05091,30.0,0.01778
+Keelung Station,Weighted retraining (w = 10),30,0.18771,0.1738,30.0,-0.09573
+Keelung Station,GPBoost (untuned)^a,30,0.26694,-0.10588,30.0,-0.04254
+Keelung Station,Level shift,100,0.2145,0.15422,100.0,0.05486
+Keelung Station,EB shrinkage,100,0.2132,0.15244,100.0,0.05128
+Keelung Station,F3 multiplicative correction,100,0.22614,-0.07474,100.0,0.00337
+Keelung Station,Local mean,100,0.24384,-0.02201,100.0,0.04643
+Keelung Station,Weighted retraining (w = 10),100,0.17523,0.28413,100.0,-0.04481
+Keelung Station,GPBoost (untuned)^a,100,0.29157,-0.08089,100.0,0.07999
+Keelung Station,Level shift,300,0.20038,0.0945,227.0,-0.009
+Keelung Station,EB shrinkage,300,0.20024,0.09266,227.0,-0.01031
+Keelung Station,F3 multiplicative correction,300,0.22828,-0.16646,227.0,-0.06196
+Keelung Station,Local mean,300,0.22691,-0.23584,227.0,-0.07865
+Keelung Station,Weighted retraining (w = 10),300,0.18356,0.24518,227.0,-0.04197
+Keelung Station,GPBoost (untuned)^a,300,0.25004,-0.21556,227.0,-0.05253
+Miaoli Station,Oracle level correction,-1,0.14015,-0.00118,,
+Miaoli Station,Level shift,0,0.35997,-3.26506,0.0,0.35595
+Miaoli Station,EB shrinkage,0,0.35997,-3.26506,0.0,0.35595
+Miaoli Station,F3 multiplicative correction,0,0.29873,-2.02482,0.0,0.29306
+Miaoli Station,Local mean,0,0.32719,-2.44418,0.0,0.32041
+Miaoli Station,Weighted retraining (w = 10),0,0.35997,-3.26506,0.0,0.35595
+Miaoli Station,GPBoost (untuned)^a,0,0.89252,-26.23497,0.0,0.89209
+Miaoli Station,Level shift,10,0.21189,-1.13306,10.0,-0.16508
+Miaoli Station,EB shrinkage,10,0.18318,-0.63524,10.0,-0.11651
+Miaoli Station,F3 multiplicative correction,10,0.21049,-1.16827,10.0,-0.18062
+Miaoli Station,Local mean,10,0.20413,-1.08752,10.0,-0.15265
+Miaoli Station,Weighted retraining (w = 10),10,0.18334,-0.65743,10.0,-0.11955
+Miaoli Station,GPBoost (untuned)^a,10,0.23042,-2.28527,10.0,-0.07345
+Miaoli Station,Level shift,30,0.22848,-1.4641,30.0,-0.19152
+Miaoli Station,EB shrinkage,30,0.21706,-1.23232,30.0,-0.17337
+Miaoli Station,F3 multiplicative correction,30,0.26398,-2.26487,30.0,-0.25294
+Miaoli Station,Local mean,30,0.25794,-2.20772,30.0,-0.23306
+Miaoli Station,Weighted retraining (w = 10),30,0.20771,-1.09216,30.0,-0.16566
+Miaoli Station,GPBoost (untuned)^a,30,0.29624,-3.29562,30.0,-0.16913
+Miaoli Station,Level shift,100,0.2485,-1.88259,100.0,-0.22094
+Miaoli Station,EB shrinkage,100,0.24441,-1.7949,100.0,-0.21507
+Miaoli Station,F3 multiplicative correction,100,0.27418,-2.48454,100.0,-0.26529
+Miaoli Station,Local mean,100,0.28024,-2.67649,100.0,-0.26031
+Miaoli Station,Weighted retraining (w = 10),100,0.24412,-1.81949,100.0,-0.2135
+Miaoli Station,GPBoost (untuned)^a,100,0.31101,-3.94344,100.0,0.06744
+Miaoli Station,Level shift,300,0.18977,-0.74064,300.0,-0.12806
+Miaoli Station,EB shrinkage,300,0.18882,-0.72506,300.0,-0.12641
+Miaoli Station,F3 multiplicative correction,300,0.22224,-1.40838,300.0,-0.19845
+Miaoli Station,Local mean,300,0.29711,-3.03713,300.0,-0.27969
+Miaoli Station,Weighted retraining (w = 10),300,0.23751,-1.76118,300.0,-0.21247
+Miaoli Station,GPBoost (untuned)^a,300,0.44499,-12.98934,300.0,-0.34325
+Nangang Station,Oracle level correction,-1,0.25301,-0.13395,,
+Nangang Station,Level shift,0,0.34411,-0.89458,0.0,0.30324
+Nangang Station,EB shrinkage,0,0.34411,-0.89458,0.0,0.30324
+Nangang Station,F3 multiplicative correction,0,0.66019,-6.77843,0.0,-0.6503
+Nangang Station,Local mean,0,0.60435,-5.95411,0.0,-0.58203
+Nangang Station,Weighted retraining (w = 10),0,0.34411,-0.89458,0.0,0.30324
+Nangang Station,GPBoost (untuned)^a,0,0.56999,-5.22684,0.0,-0.54333
+Nangang Station,Level shift,10,0.26101,-0.18084,10.0,0.11831
+Nangang Station,EB shrinkage,10,0.26551,-0.21432,10.0,0.1372
+Nangang Station,F3 multiplicative correction,10,0.21933,0.24619,10.0,0.05744
+Nangang Station,Local mean,10,0.25689,-0.22417,10.0,-0.02729
+Nangang Station,Weighted retraining (w = 10),10,0.27501,-0.32185,10.0,0.14861
+Nangang Station,GPBoost (untuned)^a,10,0.25843,-0.10407,10.0,0.0554
+Nangang Station,Level shift,30,0.25312,-0.16386,30.0,0.00845
+Nangang Station,EB shrinkage,30,0.25254,-0.15211,30.0,0.01922
+Nangang Station,F3 multiplicative correction,30,0.21647,0.17023,30.0,-0.01291
+Nangang Station,Local mean,30,0.25091,-0.07625,30.0,0.02838
+Nangang Station,Weighted retraining (w = 10),30,0.2098,0.23468,30.0,0.0257
+Nangang Station,GPBoost (untuned)^a,30,0.264,-0.29268,30.0,-0.00659
+Nangang Station,Level shift,100,0.26216,-0.30017,100.0,-0.05777
+Nangang Station,EB shrinkage,100,0.26136,-0.28864,100.0,-0.05371
+Nangang Station,F3 multiplicative correction,100,0.22023,0.06777,100.0,-0.05228
+Nangang Station,Local mean,100,0.25087,-0.07345,100.0,0.02982
+Nangang Station,Weighted retraining (w = 10),100,0.20538,0.26271,100.0,0.01034
+Nangang Station,GPBoost (untuned)^a,100,0.23765,-0.09729,100.0,-0.03427
+Nangang Station,Level shift,300,0.26003,-0.26909,300.0,-0.04646
+Nangang Station,EB shrinkage,300,0.2598,-0.26567,300.0,-0.04514
+Nangang Station,F3 multiplicative correction,300,0.2186,0.1023,300.0,-0.04072
+Nangang Station,Local mean,300,0.25081,-0.06917,300.0,0.03208
+Nangang Station,Weighted retraining (w = 10),300,0.19221,0.3084,300.0,0.0061
+Nangang Station,GPBoost (untuned)^a,300,0.2354,-0.14418,300.0,-0.0389
+Pingtung Station,Oracle level correction,-1,0.16075,0.63823,,
+Pingtung Station,Level shift,0,0.36931,-0.22117,0.0,0.36087
+Pingtung Station,EB shrinkage,0,0.36931,-0.22117,0.0,0.36087
+Pingtung Station,F3 multiplicative correction,0,0.3498,-0.14471,0.0,0.3416
+Pingtung Station,Local mean,0,0.73046,-3.06766,0.0,0.72848
+Pingtung Station,Weighted retraining (w = 10),0,0.36931,-0.22117,0.0,0.36087
+Pingtung Station,GPBoost (untuned)^a,0,1.12341,-10.39427,0.0,1.1166
+Pingtung Station,Level shift,10,0.15536,0.62227,10.0,0.00031
+Pingtung Station,EB shrinkage,10,0.15866,0.63735,10.0,0.03343
+Pingtung Station,F3 multiplicative correction,10,0.16741,0.51821,10.0,-0.04547
+Pingtung Station,Local mean,10,0.31131,-0.19124,10.0,-0.02075
+Pingtung Station,Weighted retraining (w = 10),10,0.18498,0.60247,10.0,0.10284
+Pingtung Station,GPBoost (untuned)^a,10,0.3439,-0.79676,10.0,-0.0351
+Pingtung Station,Level shift,30,0.15643,0.63304,30.0,0.01888
+Pingtung Station,EB shrinkage,30,0.15803,0.63667,30.0,0.03004
+Pingtung Station,F3 multiplicative correction,30,0.16282,0.57439,30.0,-0.01636
+Pingtung Station,Local mean,30,0.31131,-0.22721,30.0,-0.03422
+Pingtung Station,Weighted retraining (w = 10),30,0.16775,0.64499,30.0,0.0852
+Pingtung Station,GPBoost (untuned)^a,30,0.34589,-0.80684,30.0,0.04055
+Pingtung Station,Level shift,100,0.15794,0.58701,100.0,-0.03392
+Pingtung Station,EB shrinkage,100,0.15741,0.5921,100.0,-0.02997
+Pingtung Station,F3 multiplicative correction,100,0.16765,0.51597,100.0,-0.04647
+Pingtung Station,Local mean,100,0.31148,-0.16297,100.0,-0.00924
+Pingtung Station,Weighted retraining (w = 10),100,0.1535,0.58811,100.0,-0.01066
+Pingtung Station,GPBoost (untuned)^a,100,0.30539,-0.61683,100.0,-0.06406
+Pingtung Station,Level shift,300,0.1625,0.5507,300.0,-0.05772
+Pingtung Station,EB shrinkage,300,0.16218,0.55312,300.0,-0.05632
+Pingtung Station,F3 multiplicative correction,300,0.1697,0.49692,300.0,-0.05465
+Pingtung Station,Local mean,300,0.31179,-0.13565,300.0,0.00287
+Pingtung Station,Weighted retraining (w = 10),300,0.15141,0.59876,300.0,-0.02668
+Pingtung Station,GPBoost (untuned)^a,300,0.31953,-0.72076,300.0,0.0007
+Songshan Station,Oracle level correction,-1,0.32289,0.09498,,
+Songshan Station,Level shift,0,0.27685,-0.10365,0.0,-0.04472
+Songshan Station,EB shrinkage,0,0.27685,-0.10365,0.0,-0.04472
+Songshan Station,F3 multiplicative correction,0,0.70929,-3.94898,0.0,-0.70352
+Songshan Station,Local mean,0,0.64768,-3.56412,0.0,-0.62385
+Songshan Station,Weighted retraining (w = 10),0,0.27685,-0.10365,0.0,-0.04472
+Songshan Station,GPBoost (untuned)^a,0,0.63137,-3.213,0.0,-0.60791
+Songshan Station,Level shift,10,0.28674,-0.22086,10.0,-0.09465
+Songshan Station,EB shrinkage,10,0.28582,-0.21232,10.0,-0.09136
+Songshan Station,F3 multiplicative correction,10,0.2784,0.07983,10.0,-0.08771
+Songshan Station,Local mean,10,0.33377,-0.42974,10.0,-0.09481
+Songshan Station,Weighted retraining (w = 10),10,0.28651,-0.12916,10.0,-0.10065
+Songshan Station,GPBoost (untuned)^a,10,0.31948,-0.08159,10.0,-0.02433
+Songshan Station,Level shift,30,0.28108,0.01998,30.0,0.02904
+Songshan Station,EB shrinkage,30,0.28076,0.0178,30.0,0.02735
+Songshan Station,F3 multiplicative correction,30,0.2623,0.21194,30.0,-0.02648
+Songshan Station,Local mean,30,0.33071,-0.18633,30.0,0.0013
+Songshan Station,Weighted retraining (w = 10),30,0.26325,0.34316,30.0,-0.0262
+Songshan Station,GPBoost (untuned)^a,30,0.3,0.16495,30.0,-0.03371
+Songshan Station,Level shift,100,0.28615,0.04495,100.0,0.05059
+Songshan Station,EB shrinkage,100,0.28597,0.04426,100.0,0.04992
+Songshan Station,F3 multiplicative correction,100,0.26008,0.23552,100.0,-0.01235
+Songshan Station,Local mean,100,0.33509,-0.1322,100.0,0.03052
+Songshan Station,Weighted retraining (w = 10),100,0.22689,0.54534,100.0,-0.00134
+Songshan Station,GPBoost (untuned)^a,100,0.27161,0.37605,100.0,-0.01083
+Songshan Station,Level shift,300,0.30513,0.08606,300.0,0.10605
+Songshan Station,EB shrinkage,300,0.30498,0.0859,300.0,0.1057
+Songshan Station,F3 multiplicative correction,300,0.25802,0.28892,300.0,0.02826
+Songshan Station,Local mean,300,0.35293,-0.04005,300.0,0.10069
+Songshan Station,Weighted retraining (w = 10),300,0.21267,0.62073,300.0,0.00682
+Songshan Station,GPBoost (untuned)^a,300,0.28862,0.34472,300.0,-0.0174
+Songzhu Station,Oracle level correction,-1,0.19508,0.48123,,
+Songzhu Station,Level shift,0,0.25935,-0.25509,0.0,-0.2216
+Songzhu Station,EB shrinkage,0,0.25935,-0.25509,0.0,-0.2216
+Songzhu Station,F3 multiplicative correction,0,0.26208,-0.30497,0.0,-0.22569
+Songzhu Station,Local mean,0,0.2643,-0.11407,0.0,-0.00271
+Songzhu Station,Weighted retraining (w = 10),0,0.25935,-0.25509,0.0,-0.2216
+Songzhu Station,GPBoost (untuned)^a,0,0.32462,-0.42056,0.0,0.11668
+Songzhu Station,Level shift,10,0.19631,0.48115,10.0,0.07791
+Songzhu Station,EB shrinkage,10,0.18671,0.4764,10.0,0.05082
+Songzhu Station,F3 multiplicative correction,10,0.16648,0.50377,10.0,0.01074
+Songzhu Station,Local mean,10,0.31392,-0.03114,10.0,0.17492
+Songzhu Station,Weighted retraining (w = 10),10,0.17804,0.42992,10.0,-0.08923
+Songzhu Station,GPBoost (untuned)^a,10,0.27051,-0.13135,10.0,0.05543
+Songzhu Station,Level shift,30,0.17873,0.45433,30.0,0.01817
+Songzhu Station,EB shrinkage,30,0.17743,0.44653,30.0,0.01048
+Songzhu Station,F3 multiplicative correction,30,0.16659,0.43862,30.0,-0.03083
+Songzhu Station,Local mean,30,0.28309,-0.00374,30.0,0.09283
+Songzhu Station,Weighted retraining (w = 10),30,0.17041,0.46714,30.0,-0.07808
+Songzhu Station,GPBoost (untuned)^a,30,0.25787,-0.00301,30.0,0.03594
+Songzhu Station,Level shift,100,0.17504,0.41251,100.0,-0.01573
+Songzhu Station,EB shrinkage,100,0.17499,0.4094,100.0,-0.01775
+Songzhu Station,F3 multiplicative correction,100,0.16942,0.39601,100.0,-0.05065
+Songzhu Station,Local mean,100,0.26875,-0.05689,100.0,0.03157
+Songzhu Station,Weighted retraining (w = 10),100,0.1618,0.55447,100.0,-0.06958
+Songzhu Station,GPBoost (untuned)^a,100,0.24651,0.07354,100.0,-0.00922
+Songzhu Station,Level shift,300,0.17515,0.41698,300.0,-0.01273
+Songzhu Station,EB shrinkage,300,0.17512,0.41596,300.0,-0.01342
+Songzhu Station,F3 multiplicative correction,300,0.16937,0.39664,300.0,-0.05037
+Songzhu Station,Local mean,300,0.26754,-0.06784,300.0,0.02398
+Songzhu Station,Weighted retraining (w = 10),300,0.15648,0.5662,300.0,-0.0646
+Songzhu Station,GPBoost (untuned)^a,300,0.2906,-0.19369,300.0,-0.0655
+Taichung Station,Oracle level correction,-1,0.13473,0.54867,,
+Taichung Station,Level shift,0,0.14605,0.49811,0.0,0.08446
+Taichung Station,EB shrinkage,0,0.14605,0.49811,0.0,0.08446
+Taichung Station,F3 multiplicative correction,0,0.13983,0.52326,0.0,0.05905
+Taichung Station,Local mean,0,0.21284,-0.0009,0.0,0.06499
+Taichung Station,Weighted retraining (w = 10),0,0.14605,0.49811,0.0,0.08446
+Taichung Station,GPBoost (untuned)^a,0,0.2703,-1.13142,0.0,-0.06026
+Taichung Station,Level shift,10,0.17115,0.20208,10.0,-0.11581
+Taichung Station,EB shrinkage,10,0.16188,0.28373,10.0,-0.0976
+Taichung Station,F3 multiplicative correction,10,0.18408,0.05303,10.0,-0.13534
+Taichung Station,Local mean,10,0.23169,-0.63138,10.0,-0.1232
+Taichung Station,Weighted retraining (w = 10),10,0.18595,-0.0158,10.0,-0.13464
+Taichung Station,GPBoost (untuned)^a,10,0.24665,-0.80332,10.0,-0.01589
+Taichung Station,Level shift,30,0.15833,0.31512,30.0,-0.08985
+Taichung Station,EB shrinkage,30,0.15586,0.33668,30.0,-0.08423
+Taichung Station,F3 multiplicative correction,30,0.16193,0.26666,30.0,-0.09476
+Taichung Station,Local mean,30,0.22809,-0.57853,30.0,-0.11484
+Taichung Station,Weighted retraining (w = 10),30,0.16073,0.20527,30.0,-0.09186
+Taichung Station,GPBoost (untuned)^a,30,0.25536,-1.05302,30.0,-0.10449
+Taichung Station,Level shift,100,0.17307,0.185,100.0,-0.11934
+Taichung Station,EB shrinkage,100,0.17196,0.19482,100.0,-0.11732
+Taichung Station,F3 multiplicative correction,100,0.17917,0.10115,100.0,-0.12713
+Taichung Station,Local mean,100,0.22152,-0.48202,100.0,-0.09851
+Taichung Station,Weighted retraining (w = 10),100,0.16183,0.23443,100.0,-0.10459
+Taichung Station,GPBoost (untuned)^a,100,0.23367,-0.79894,100.0,-0.12867
+Taichung Station,Level shift,300,0.18835,0.04782,300.0,-0.1451
+Taichung Station,EB shrinkage,300,0.18787,0.0522,300.0,-0.14434
+Taichung Station,F3 multiplicative correction,300,0.18771,0.01702,300.0,-0.14122
+Taichung Station,Local mean,300,0.21832,-0.43405,300.0,-0.08978
+Taichung Station,Weighted retraining (w = 10),300,0.1539,0.29465,300.0,-0.09064
+Taichung Station,GPBoost (untuned)^a,300,0.24819,-1.39457,300.0,-0.14
+Tainan Station,Oracle level correction,-1,0.14068,0.39338,,
+Tainan Station,Level shift,0,0.12954,0.36037,0.0,-0.00525
+Tainan Station,EB shrinkage,0,0.12954,0.36037,0.0,-0.00525
+Tainan Station,F3 multiplicative correction,0,0.13502,0.41389,0.0,0.03214
+Tainan Station,Local mean,0,0.17647,-0.05609,0.0,0.00898
+Tainan Station,Weighted retraining (w = 10),0,0.12954,0.36037,0.0,-0.00525
+Tainan Station,GPBoost (untuned)^a,0,0.31182,-1.18156,0.0,0.18456
+Tainan Station,Level shift,10,0.16423,-0.11124,10.0,-0.13302
+Tainan Station,EB shrinkage,10,0.15688,-0.04498,10.0,-0.12135
+Tainan Station,F3 multiplicative correction,10,0.16349,-0.13746,10.0,-0.13248
+Tainan Station,Local mean,10,0.19929,-0.46424,10.0,-0.09846
+Tainan Station,Weighted retraining (w = 10),10,0.15736,-0.1341,10.0,-0.10971
+Tainan Station,GPBoost (untuned)^a,10,0.21199,-0.98669,10.0,-0.10883
+Tainan Station,Level shift,30,0.13777,0.13987,30.0,-0.08302
+Tainan Station,EB shrinkage,30,0.13688,0.15026,30.0,-0.0805
+Tainan Station,F3 multiplicative correction,30,0.14076,0.0649,30.0,-0.0971
+Tainan Station,Local mean,30,0.18386,-0.28418,30.0,-0.06262
+Tainan Station,Weighted retraining (w = 10),30,0.14683,-0.03516,30.0,-0.08849
+Tainan Station,GPBoost (untuned)^a,30,0.23293,-0.88195,30.0,-0.16933
+Tainan Station,Level shift,100,0.14049,0.11043,100.0,-0.08989
+Tainan Station,EB shrinkage,100,0.14014,0.11413,100.0,-0.08905
+Tainan Station,F3 multiplicative correction,100,0.14608,0.01516,100.0,-0.10658
+Tainan Station,Local mean,100,0.20591,-0.53451,100.0,-0.11048
+Tainan Station,Weighted retraining (w = 10),100,0.14509,0.00654,100.0,-0.09479
+Tainan Station,GPBoost (untuned)^a,100,0.21135,-0.93972,100.0,-0.16484
+Tainan Station,Level shift,300,0.13,0.24936,300.0,-0.05305
+Tainan Station,EB shrinkage,300,0.12997,0.24986,300.0,-0.05289
+Tainan Station,F3 multiplicative correction,300,0.12931,0.20105,300.0,-0.06697
+Tainan Station,Local mean,300,0.18196,-0.25846,300.0,-0.05666
+Tainan Station,Weighted retraining (w = 10),300,0.14116,0.10128,300.0,-0.08621
+Tainan Station,GPBoost (untuned)^a,300,0.19378,-0.37432,300.0,-0.1116
+Taipei Station,Oracle level correction,-1,0.25943,0.17308,,
+Taipei Station,Level shift,0,0.26406,-0.00559,0.0,-0.05718
+Taipei Station,EB shrinkage,0,0.26406,-0.00559,0.0,-0.05718
+Taipei Station,F3 multiplicative correction,0,0.71322,-5.59681,0.0,-0.7081
+Taipei Station,Local mean,0,0.67472,-5.32364,0.0,-0.66723
+Taipei Station,Weighted retraining (w = 10),0,0.26406,-0.00559,0.0,-0.05718
+Taipei Station,GPBoost (untuned)^a,0,0.67733,-4.99134,0.0,-0.65837
+Taipei Station,Level shift,10,0.26373,-0.00167,10.0,-0.05558
+Taipei Station,EB shrinkage,10,0.26375,-0.00197,10.0,-0.0557
+Taipei Station,F3 multiplicative correction,10,0.24028,0.11269,10.0,-0.05571
+Taipei Station,Local mean,10,0.27584,-0.10504,10.0,0.01185
+Taipei Station,Weighted retraining (w = 10),10,0.22578,0.2539,10.0,-0.04733
+Taipei Station,GPBoost (untuned)^a,10,0.26803,-0.00813,10.0,-0.05254
+Taipei Station,Level shift,30,0.2738,-0.10786,30.0,-0.09393
+Taipei Station,EB shrinkage,30,0.27349,-0.10481,30.0,-0.09295
+Taipei Station,F3 multiplicative correction,30,0.26307,-0.17367,30.0,-0.14014
+Taipei Station,Local mean,30,0.27579,-0.2644,30.0,-0.05324
+Taipei Station,Weighted retraining (w = 10),30,0.22353,0.25436,30.0,-0.03023
+Taipei Station,GPBoost (untuned)^a,30,0.30091,-0.32246,30.0,-0.03964
+Taipei Station,Level shift,100,0.26532,-0.02044,100.0,-0.06307
+Taipei Station,EB shrinkage,100,0.26531,-0.02032,100.0,-0.06302
+Taipei Station,F3 multiplicative correction,100,0.24631,0.0272,100.0,-0.08544
+Taipei Station,Local mean,100,0.27537,-0.24609,100.0,-0.04704
+Taipei Station,Weighted retraining (w = 10),100,0.21189,0.3248,100.0,-0.05108
+Taipei Station,GPBoost (untuned)^a,100,0.23849,0.14715,100.0,-0.04394
+Taipei Station,Level shift,300,0.26974,-0.06769,300.0,-0.08046
+Taipei Station,EB shrinkage,300,0.26972,-0.06751,300.0,-0.08039
+Taipei Station,F3 multiplicative correction,300,0.2419,0.08784,300.0,-0.06498
+Taipei Station,Local mean,300,0.2749,-0.13177,300.0,-0.00147
+Taipei Station,Weighted retraining (w = 10),300,0.19859,0.41045,300.0,-0.04293
+Taipei Station,GPBoost (untuned)^a,300,0.25915,-0.03646,300.0,-0.07646
+Taitung Station,Oracle level correction,-1,0.20008,0.18221,,
+Taitung Station,Level shift,0,0.3993,-1.23656,0.0,0.38162
+Taitung Station,EB shrinkage,0,0.3993,-1.23656,0.0,0.38162
+Taitung Station,F3 multiplicative correction,0,0.41674,-1.44538,0.0,0.40321
+Taitung Station,Local mean,0,0.57115,-2.71081,0.0,0.56225
+Taitung Station,Weighted retraining (w = 10),0,0.3993,-1.23656,0.0,0.38162
+Taitung Station,GPBoost (untuned)^a,0,0.67227,-5.93716,0.0,0.62084
+Taitung Station,Level shift,10,0.31879,-1.13481,10.0,-0.27189
+Taitung Station,EB shrinkage,10,0.27668,-0.69153,10.0,-0.2124
+Taitung Station,F3 multiplicative correction,10,0.20796,-0.11716,10.0,-0.1209
+Taitung Station,Local mean,10,0.24701,-0.04883,10.0,0.04044
+Taitung Station,Weighted retraining (w = 10),10,0.1732,0.36632,10.0,0.01985
+Taitung Station,GPBoost (untuned)^a,10,0.6507,-6.82271,10.0,-0.58486
+Taitung Station,Level shift,30,0.21393,-0.11049,30.0,-0.10239
+Taitung Station,EB shrinkage,30,0.20806,-0.05308,30.0,-0.08676
+Taitung Station,F3 multiplicative correction,30,0.18314,0.12555,30.0,-0.06216
+Taitung Station,Local mean,30,0.26107,-0.24887,30.0,-0.03721
+Taitung Station,Weighted retraining (w = 10),30,0.16943,0.3739,30.0,0.01121
+Taitung Station,GPBoost (untuned)^a,30,0.39022,-2.06,30.0,0.10583
+Taitung Station,Level shift,100,0.20848,-0.05707,100.0,-0.0879
+Taitung Station,EB shrinkage,100,0.20683,-0.04105,100.0,-0.08324
+Taitung Station,F3 multiplicative correction,100,0.17821,0.18176,100.0,-0.04358
+Taitung Station,Local mean,100,0.255,-0.16458,100.0,-0.01117
+Taitung Station,Weighted retraining (w = 10),100,0.17558,0.29686,100.0,-0.01417
+Taitung Station,GPBoost (untuned)^a,100,0.44605,-3.41056,100.0,0.02264
+Taitung Station,Level shift,300,0.19544,0.12679,300.0,-0.01699
+Taitung Station,EB shrinkage,300,0.19541,0.129,300.0,-0.01567
+Taitung Station,F3 multiplicative correction,300,0.17442,0.23504,300.0,-0.02179
+Taitung Station,Local mean,300,0.27364,-0.43394,300.0,-0.08188
+Taitung Station,Weighted retraining (w = 10),300,0.15526,0.33399,300.0,-0.05428
+Taitung Station,GPBoost (untuned)^a,300,0.43832,-3.58496,300.0,-0.12958
+Taoyuan Station,Oracle level correction,-1,0.19463,0.50358,,
+Taoyuan Station,Level shift,0,0.22962,0.10352,0.0,-0.15933
+Taoyuan Station,EB shrinkage,0,0.22962,0.10352,0.0,-0.15933
+Taoyuan Station,F3 multiplicative correction,0,0.20646,0.24619,0.0,-0.12557
+Taoyuan Station,Local mean,0,0.29553,-0.03103,0.0,0.06543
+Taoyuan Station,Weighted retraining (w = 10),0,0.22962,0.10352,0.0,-0.15933
+Taoyuan Station,GPBoost (untuned)^a,0,0.29276,-0.04641,0.0,0.09698
+Taoyuan Station,Level shift,10,0.18763,0.36922,10.0,-0.06007
+Taoyuan Station,EB shrinkage,10,0.18989,0.35103,10.0,-0.06904
+Taoyuan Station,F3 multiplicative correction,10,0.21093,0.21723,10.0,-0.13427
+Taoyuan Station,Local mean,10,0.3206,-0.00306,10.0,0.15181
+Taoyuan Station,Weighted retraining (w = 10),10,0.23166,0.14775,10.0,-0.17436
+Taoyuan Station,GPBoost (untuned)^a,10,0.26161,0.05698,10.0,-0.01731
+Taoyuan Station,Level shift,30,0.2101,0.21868,30.0,-0.12248
+Taoyuan Station,EB shrinkage,30,0.21066,0.21529,30.0,-0.12366
+Taoyuan Station,F3 multiplicative correction,30,0.21676,0.17962,30.0,-0.14503
+Taoyuan Station,Local mean,30,0.2854,-0.21534,30.0,-0.04202
+Taoyuan Station,Weighted retraining (w = 10),30,0.2167,0.1956,30.0,-0.14873
+Taoyuan Station,GPBoost (untuned)^a,30,0.31089,-0.26029,30.0,-0.08556
+Taoyuan Station,Level shift,100,0.18255,0.42002,100.0,-0.03115
+Taoyuan Station,EB shrinkage,100,0.1827,0.41805,100.0,-0.03241
+Taoyuan Station,F3 multiplicative correction,100,0.17746,0.44326,100.0,-0.04977
+Taoyuan Station,Local mean,100,0.28808,-0.08865,100.0,0.02005
+Taoyuan Station,Weighted retraining (w = 10),100,0.17303,0.43937,100.0,-0.06836
+Taoyuan Station,GPBoost (untuned)^a,100,0.24236,0.0494,100.0,-0.01452
+Taoyuan Station,Level shift,300,0.18113,0.45956,300.0,-0.00157
+Taoyuan Station,EB shrinkage,300,0.18112,0.45898,300.0,-0.00209
+Taoyuan Station,F3 multiplicative correction,300,0.17408,0.47035,300.0,-0.03487
+Taoyuan Station,Local mean,300,0.29633,-0.02761,300.0,0.06916
+Taoyuan Station,Weighted retraining (w = 10),300,0.16255,0.52289,300.0,-0.05441
+Taoyuan Station,GPBoost (untuned)^a,300,0.3111,-0.37879,300.0,-0.01849
+Wenxin Forest Park Station,Oracle level correction,-1,0.19945,0.31877,,
+Wenxin Forest Park Station,Level shift,0,0.27931,-0.26298,0.0,-0.23329
+Wenxin Forest Park Station,EB shrinkage,0,0.27931,-0.26298,0.0,-0.23329
+Wenxin Forest Park Station,F3 multiplicative correction,0,0.28425,-0.31465,0.0,-0.24169
+Wenxin Forest Park Station,Local mean,0,0.25426,-0.10346,0.0,-0.01455
+Wenxin Forest Park Station,Weighted retraining (w = 10),0,0.27931,-0.26298,0.0,-0.23329
+Wenxin Forest Park Station,GPBoost (untuned)^a,0,0.29719,-0.28871,0.0,-0.06037
+Wenxin Forest Park Station,Level shift,10,0.18314,0.28092,10.0,-0.00146
+Wenxin Forest Park Station,EB shrinkage,10,0.18309,0.2582,10.0,-0.02249
+Wenxin Forest Park Station,F3 multiplicative correction,10,0.18352,0.29501,10.0,-0.00995
+Wenxin Forest Park Station,Local mean,10,0.25487,-0.08608,10.0,-0.00302
+Wenxin Forest Park Station,Weighted retraining (w = 10),10,0.20245,0.11967,10.0,-0.10709
+Wenxin Forest Park Station,GPBoost (untuned)^a,10,0.26803,-0.04748,10.0,0.05381
+Wenxin Forest Park Station,Level shift,30,0.18374,0.24622,30.0,-0.03198
+Wenxin Forest Park Station,EB shrinkage,30,0.18443,0.23741,30.0,-0.03846
+Wenxin Forest Park Station,F3 multiplicative correction,30,0.18602,0.25012,30.0,-0.04517
+Wenxin Forest Park Station,Local mean,30,0.25525,-0.07911,30.0,0.00193
+Wenxin Forest Park Station,Weighted retraining (w = 10),30,0.18026,0.27143,30.0,-0.07548
+Wenxin Forest Park Station,GPBoost (untuned)^a,30,0.27975,-0.0238,30.0,0.01785
+Wenxin Forest Park Station,Level shift,100,0.1862,0.21975,100.0,-0.05047
+Wenxin Forest Park Station,EB shrinkage,100,0.18652,0.21694,100.0,-0.05228
+Wenxin Forest Park Station,F3 multiplicative correction,100,0.1899,0.21567,100.0,-0.06591
+Wenxin Forest Park Station,Local mean,100,0.25405,-0.11548,100.0,-0.02197
+Wenxin Forest Park Station,Weighted retraining (w = 10),100,0.16547,0.34281,100.0,-0.06038
+Wenxin Forest Park Station,GPBoost (untuned)^a,100,0.26057,-0.09556,100.0,-0.01573
+Wenxin Forest Park Station,Level shift,300,0.18374,0.24626,300.0,-0.03195
+Wenxin Forest Park Station,EB shrinkage,300,0.1838,0.24537,300.0,-0.03262
+Wenxin Forest Park Station,F3 multiplicative correction,300,0.18703,0.24027,300.0,-0.05148
+Wenxin Forest Park Station,Local mean,300,0.25413,-0.1099,300.0,-0.01857
+Wenxin Forest Park Station,Weighted retraining (w = 10),300,0.16385,0.37521,300.0,-0.05176
+Wenxin Forest Park Station,GPBoost (untuned)^a,300,0.27519,-0.15915,300.0,-0.08625
+Yilan Station,Oracle level correction,-1,0.20365,0.42237,,
+Yilan Station,Level shift,0,0.22872,0.38812,0.0,0.12726
+Yilan Station,EB shrinkage,0,0.22872,0.38812,0.0,0.12726
+Yilan Station,F3 multiplicative correction,0,0.21699,0.43595,0.0,0.14154
+Yilan Station,Local mean,0,0.44486,-0.61516,0.0,0.3904
+Yilan Station,Weighted retraining (w = 10),0,0.22872,0.38812,0.0,0.12726
+Yilan Station,GPBoost (untuned)^a,0,0.52056,-2.88635,0.0,0.40523
+Yilan Station,Level shift,10,0.24802,-0.17257,10.0,-0.20592
+Yilan Station,EB shrinkage,10,0.23119,-0.04633,10.0,-0.17572
+Yilan Station,F3 multiplicative correction,10,0.20065,0.12733,10.0,-0.14009
+Yilan Station,Local mean,10,0.28036,-0.09609,10.0,0.00917
+Yilan Station,Weighted retraining (w = 10),10,0.18254,0.28364,10.0,-0.07574
+Yilan Station,GPBoost (untuned)^a,10,0.33646,-0.63036,10.0,-0.07905
+Yilan Station,Level shift,30,0.23813,-0.09899,30.0,-0.18876
+Yilan Station,EB shrinkage,30,0.23267,-0.05771,30.0,-0.1786
+Yilan Station,F3 multiplicative correction,30,0.20582,0.08528,30.0,-0.15083
+Yilan Station,Local mean,30,0.27784,-0.18244,30.0,-0.03164
+Yilan Station,Weighted retraining (w = 10),30,0.1785,0.30261,30.0,-0.07078
+Yilan Station,GPBoost (untuned)^a,30,0.34225,-1.0882,30.0,-0.09154
+Yilan Station,Level shift,100,0.20866,0.13672,100.0,-0.12341
+Yilan Station,EB shrinkage,100,0.20777,0.14426,100.0,-0.12094
+Yilan Station,F3 multiplicative correction,100,0.19469,0.17888,100.0,-0.12607
+Yilan Station,Local mean,100,0.27869,-0.13606,100.0,-0.01134
+Yilan Station,Weighted retraining (w = 10),100,0.1601,0.48314,100.0,-0.06045
+Yilan Station,GPBoost (untuned)^a,100,0.27456,-0.07386,100.0,0.00278
+Yilan Station,Level shift,300,0.19203,0.30819,300.0,-0.05494
+Yilan Station,EB shrinkage,300,0.19196,0.30935,300.0,-0.05433
+Yilan Station,F3 multiplicative correction,300,0.17666,0.3628,300.0,-0.06348
+Yilan Station,Local mean,300,0.29459,-0.01094,300.0,0.08072
+Yilan Station,Weighted retraining (w = 10),300,0.14243,0.64545,300.0,-0.03971
+Yilan Station,GPBoost (untuned)^a,300,0.34075,-0.65254,300.0,0.07397
+Yingge Station,Oracle level correction,-1,0.11818,0.40752,,
+Yingge Station,Level shift,0,0.34648,-2.3708,0.0,0.34488
+Yingge Station,EB shrinkage,0,0.34648,-2.3708,0.0,0.34488
+Yingge Station,F3 multiplicative correction,0,0.53286,-6.81838,0.0,0.53261
+Yingge Station,Local mean,0,0.17466,-0.05887,0.0,-0.00013
+Yingge Station,Weighted retraining (w = 10),0,0.34648,-2.3708,0.0,0.34488
+Yingge Station,GPBoost (untuned)^a,0,0.22441,-1.18426,0.0,0.09571
+Yingge Station,Level shift,10,0.12396,0.31929,10.0,-0.0369
+Yingge Station,EB shrinkage,10,0.11824,0.39506,10.0,-0.00085
+Yingge Station,F3 multiplicative correction,10,0.11151,0.4366,10.0,-0.00954
+Yingge Station,Local mean,10,0.18582,-0.20891,10.0,0.13589
+Yingge Station,Weighted retraining (w = 10),10,0.11499,0.41256,10.0,0.02653
+Yingge Station,GPBoost (untuned)^a,10,0.22898,-1.49,10.0,0.03878
+Yingge Station,Level shift,30,0.12049,0.36276,30.0,-0.02028
+Yingge Station,EB shrinkage,30,0.11884,0.38548,30.0,-0.00802
+Yingge Station,F3 multiplicative correction,30,0.12631,0.28326,30.0,-0.05729
+Yingge Station,Local mean,30,0.17165,-0.00905,30.0,0.02854
+Yingge Station,Weighted retraining (w = 10),30,0.11744,0.39431,30.0,0.00197
+Yingge Station,GPBoost (untuned)^a,30,0.19202,-0.88662,30.0,-0.08456
+Yingge Station,Level shift,100,0.12571,0.2994,100.0,-0.04308
+Yingge Station,EB shrinkage,100,0.12455,0.31252,100.0,-0.03908
+Yingge Station,F3 multiplicative correction,100,0.12263,0.31789,100.0,-0.0493
+Yingge Station,Local mean,100,0.1711,-0.00124,100.0,0.04018
+Yingge Station,Weighted retraining (w = 10),100,0.12218,0.32997,100.0,-0.0323
+Yingge Station,GPBoost (untuned)^a,100,0.17611,-0.63142,100.0,-0.02656
+Yingge Station,Level shift,300,0.13157,0.23806,300.0,-0.05919
+Yingge Station,EB shrinkage,300,0.13099,0.24393,300.0,-0.05779
+Yingge Station,F3 multiplicative correction,300,0.12718,0.27478,300.0,-0.05913
+Yingge Station,Local mean,300,0.17668,-0.09882,300.0,-0.01408
+Yingge Station,Weighted retraining (w = 10),300,0.12442,0.27779,300.0,-0.04891
+Yingge Station,GPBoost (untuned)^a,300,0.21562,-1.2989,300.0,-0.08651
+Yunlin Station,Oracle level correction,-1,0.20947,0.2809,,
+Yunlin Station,Level shift,0,0.4763,-2.164,0.0,0.47603
+Yunlin Station,EB shrinkage,0,0.4763,-2.164,0.0,0.47603
+Yunlin Station,F3 multiplicative correction,0,0.37848,-1.01739,0.0,0.37398
+Yunlin Station,Local mean,0,0.63237,-3.31269,0.0,0.62922
+Yunlin Station,Weighted retraining (w = 10),0,0.4763,-2.164,0.0,0.47603
+Yunlin Station,GPBoost (untuned)^a,0,0.71596,-6.9805,0.0,0.63979
+Yunlin Station,Level shift,10,0.22495,0.2085,10.0,-0.06931
+Yunlin Station,EB shrinkage,10,0.21275,0.27108,10.0,-0.01874
+Yunlin Station,F3 multiplicative correction,10,0.18072,0.22819,10.0,-0.1068
+Yunlin Station,Local mean,10,0.25048,-0.26083,10.0,-0.06435
+Yunlin Station,Weighted retraining (w = 10),10,0.16959,0.45097,10.0,0.04951
+Yunlin Station,GPBoost (untuned)^a,10,0.45701,-3.57749,10.0,-0.36631
+Yunlin Station,Level shift,30,0.26914,-0.15969,30.0,-0.18676
+Yunlin Station,EB shrinkage,30,0.25921,-0.06763,30.0,-0.16492
+Yunlin Station,F3 multiplicative correction,30,0.2081,0.00406,30.0,-0.15878
+Yunlin Station,Local mean,30,0.25423,-0.44442,30.0,-0.11075
+Yunlin Station,Weighted retraining (w = 10),30,0.16816,0.3217,30.0,-0.06538
+Yunlin Station,GPBoost (untuned)^a,30,0.44089,-4.64701,30.0,-0.23909
+Yunlin Station,Level shift,100,0.29487,-0.38367,100.0,-0.23183
+Yunlin Station,EB shrinkage,100,0.29054,-0.34501,100.0,-0.22466
+Yunlin Station,F3 multiplicative correction,100,0.23409,-0.23054,100.0,-0.20116
+Yunlin Station,Local mean,100,0.26796,-0.73663,100.0,-0.16777
+Yunlin Station,Weighted retraining (w = 10),100,0.20765,0.02124,100.0,-0.14834
+Yunlin Station,GPBoost (untuned)^a,100,0.36455,-1.63297,100.0,-0.10239
+Yunlin Station,Level shift,300,0.24275,0.07603,300.0,-0.12393
+Yunlin Station,EB shrinkage,300,0.24201,0.08218,300.0,-0.12189
+Yunlin Station,F3 multiplicative correction,300,0.20513,0.02956,300.0,-0.15359
+Yunlin Station,Local mean,300,0.27637,-0.89012,300.0,-0.19312
+Yunlin Station,Weighted retraining (w = 10),300,0.19357,0.08163,300.0,-0.13875
+Yunlin Station,GPBoost (untuned)^a,300,0.40404,-3.47918,300.0,-0.03988
+Zuoying Station,Oracle level correction,-1,0.16529,0.4426,,
+Zuoying Station,Level shift,0,0.17428,0.20995,0.0,-0.08459
+Zuoying Station,EB shrinkage,0,0.17428,0.20995,0.0,-0.08459
+Zuoying Station,F3 multiplicative correction,0,0.17805,0.17231,0.0,-0.09968
+Zuoying Station,Local mean,0,0.24154,-0.00145,0.0,0.09987
+Zuoying Station,Weighted retraining (w = 10),0,0.17428,0.20995,0.0,-0.08459
+Zuoying Station,GPBoost (untuned)^a,0,0.28997,-0.65252,0.0,0.0952
+Zuoying Station,Level shift,10,0.19252,0.06327,10.0,-0.12324
+Zuoying Station,EB shrinkage,10,0.19065,0.078,10.0,-0.11974
+Zuoying Station,F3 multiplicative correction,10,0.18998,0.07406,10.0,-0.12381
+Zuoying Station,Local mean,10,0.26555,-0.67933,10.0,-0.14967
+Zuoying Station,Weighted retraining (w = 10),10,0.18581,0.08986,10.0,-0.12292
+Zuoying Station,GPBoost (untuned)^a,10,0.31467,-1.17064,10.0,-0.12072
+Zuoying Station,Level shift,30,0.17147,0.23326,30.0,-0.07741
+Zuoying Station,EB shrinkage,30,0.17156,0.23253,30.0,-0.07764
+Zuoying Station,F3 multiplicative correction,30,0.16982,0.24243,30.0,-0.07949
+Zuoying Station,Local mean,30,0.26002,-0.59385,30.0,-0.13416
+Zuoying Station,Weighted retraining (w = 10),30,0.16375,0.29163,30.0,-0.07713
+Zuoying Station,GPBoost (untuned)^a,30,0.23725,-0.24628,30.0,-0.00308
+Zuoying Station,Level shift,100,0.16193,0.31911,100.0,-0.0467
+Zuoying Station,EB shrinkage,100,0.16202,0.3182,100.0,-0.04708
+Zuoying Station,F3 multiplicative correction,100,0.16145,0.32119,100.0,-0.05158
+Zuoying Station,Local mean,100,0.24767,-0.38813,100.0,-0.09144
+Zuoying Station,Weighted retraining (w = 10),100,0.16571,0.29039,100.0,-0.07064
+Zuoying Station,GPBoost (untuned)^a,100,0.23943,-0.42274,100.0,-0.03531
+Zuoying Station,Level shift,300,0.16795,0.26338,300.0,-0.06752
+Zuoying Station,EB shrinkage,300,0.16796,0.26322,300.0,-0.06757
+Zuoying Station,F3 multiplicative correction,300,0.17099,0.23221,300.0,-0.08264
+Zuoying Station,Local mean,300,0.25224,-0.46668,300.0,-0.10884
+Zuoying Station,Weighted retraining (w = 10),300,0.17338,0.26571,300.0,-0.0805
+Zuoying Station,GPBoost (untuned)^a,300,0.27189,-0.69524,300.0,-0.10704

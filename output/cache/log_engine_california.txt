@@ -1,0 +1,2 @@
+  [CA random/spatial 5-fold] 60.2s
+  [CA LOCO LightGBM] 248.0s

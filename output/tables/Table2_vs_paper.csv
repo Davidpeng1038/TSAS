@@ -1,0 +1,9 @@
+Validation design,TW R² (run),TW R² (paper),TW MAPE (run),TW MAPE (paper),CA R² (run),CA R² (paper),CA MAPE (run),CA MAPE (paper)
+Random five-fold,0.875,0.87,0.1363,0.137,0.7722,0.78,0.1839,0.182
+Location-grouped five-fold,0.8557,0.86,0.1443,0.145,,,,
+Spatial-block five-fold,0.8191,0.81,0.1606,0.166,0.735,0.75,0.2056,0.197
+Temporal holdout (final 20%),0.7994,0.8,0.1711,0.17,,,,
+Rolling origin (2018–2026),0.842,0.84,0.1538,0.152,,,,
+Leave-one-city-out,-0.2521,-0.25,0.3038,0.301,,,,
+Leave-one-group-out (station area / county),0.3393,0.35,0.2795,0.281,-0.2612,-0.38,0.3751,0.393
+Leave-one-group-out + future period,0.2477,0.23,0.2989,0.302,,,,

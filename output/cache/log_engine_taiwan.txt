@@ -1,0 +1,5 @@
+  [TW random 5-fold s0] 327.0s
+  [TW location-grouped s0] 107.8s
+  [TW spatial-block s0] 92.5s
+  [TW temporal holdout s0] 28.6s
+  [TW rolling origin s0] 172.8s

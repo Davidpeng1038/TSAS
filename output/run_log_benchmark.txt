@@ -1,0 +1,60 @@
+DMVA reproduction  (full mode, 2 threads per fit)
+
+[0] Data preparation
+
+[8] 4.9  Computational Efficiency -> Figure 3, Table 6, Table 7
+    lgb n= 10,000 G= 26 random      2.66s fits=  5 rss=159 MB
+    lgb n= 10,000 G= 26 block       2.40s fits=  5 rss=160 MB
+    lgb n= 10,000 G= 26 logo        7.89s fits= 26 rss=160 MB
+    lgb n= 10,000 G= 26 phaseA     18.07s fits= 53 rss=168 MB
+    lgb n= 10,000 G= 26 phaseB      0.25s fits=  1 rss=160 MB
+    lgb n= 30,000 G= 26 random      2.57s fits=  5 rss=164 MB
+    lgb n= 30,000 G= 26 block       2.68s fits=  5 rss=164 MB
+    lgb n= 30,000 G= 26 logo       12.84s fits= 26 rss=164 MB
+    lgb n= 30,000 G= 26 phaseA     25.61s fits= 53 rss=178 MB
+    lgb n= 30,000 G= 26 phaseB      0.44s fits=  1 rss=168 MB
+    lgb n=100,000 G= 26 random      5.54s fits=  5 rss=193 MB
+    lgb n=100,000 G= 26 block       5.92s fits=  5 rss=195 MB
+    lgb n=100,000 G= 26 logo       25.91s fits= 26 rss=193 MB
+    lgb n=100,000 G= 26 phaseA     55.85s fits= 53 rss=212 MB
+    lgb n=100,000 G= 26 phaseB      0.99s fits=  1 rss=203 MB
+    lgb n=300,000 G= 26 random     13.06s fits=  5 rss=256 MB
+    lgb n=300,000 G= 26 block      12.17s fits=  5 rss=259 MB
+    lgb n=300,000 G= 26 logo       65.44s fits= 26 rss=261 MB
+    lgb n=300,000 G= 26 phaseA    170.23s fits= 53 rss=304 MB
+    lgb n=300,000 G= 26 phaseB      2.46s fits=  1 rss=284 MB
+    lgb n=100,000 G= 10 random      5.72s fits=  5 rss=192 MB
+    lgb n=100,000 G= 10 block       5.65s fits=  5 rss=195 MB
+    lgb n=100,000 G= 10 logo       10.86s fits= 10 rss=192 MB
+    lgb n=100,000 G= 10 phaseA     25.32s fits= 21 rss=208 MB
+    lgb n=100,000 G= 10 phaseB      1.05s fits=  1 rss=200 MB
+    lgb n=100,000 G= 50 random      6.18s fits=  5 rss=192 MB
+    lgb n=100,000 G= 50 block       6.20s fits=  5 rss=194 MB
+    lgb n=100,000 G= 50 logo       50.51s fits= 50 rss=196 MB
+    lgb n=100,000 G= 50 phaseA    117.79s fits=101 rss=213 MB
+    lgb n=100,000 G= 50 phaseB      1.04s fits=  1 rss=202 MB
+    lgb n=100,000 G=100 random      5.37s fits=  5 rss=192 MB
+    lgb n=100,000 G=100 block       5.18s fits=  5 rss=195 MB
+    lgb n=100,000 G=100 logo       92.24s fits=100 rss=196 MB
+    lgb n=100,000 G=100 phaseA    220.74s fits=201 rss=214 MB
+    lgb n=100,000 G=100 phaseB      0.87s fits=  1 rss=202 MB
+    rf  n= 30,000 G= 26 random     43.72s fits=  5 rss=417 MB
+    rf  n= 30,000 G= 26 block      44.23s fits=  5 rss=424 MB
+    rf  n= 30,000 G= 26 logo      298.55s fits= 26 rss=388 MB
+    rf  n= 30,000 G= 26 phaseA    597.60s fits= 53 rss=592 MB
+    rf  n= 30,000 G= 26 phaseB     11.61s fits=  1 rss=340 MB
+    lgb n=299,093 G= 26 random     12.19s fits=  5 rss=336 MB
+    lgb n=299,093 G= 26 block      13.92s fits=  5 rss=343 MB
+    lgb n=299,093 G= 26 logo       67.82s fits= 26 rss=348 MB
+    lgb n=299,093 G= 26 phaseA    230.80s fits= 53 rss=355 MB
+    lgb n=299,093 G= 26 phaseB      2.22s fits=  1 rss=359 MB
+  wrote output/figures/Figure3_computational_cost.png / .pdf
+  wrote output/tables/Table6_theoretical_cost.csv / .md
+  wrote output/tables/Table7_measured_cost.csv / .md
+    done in 2365s
+
+[9] 5.   Discussion -> Table 8
+  wrote output/tables/Table8_layer_instantiation.csv / .md
+    done in 0s
+
+All done in 39.4 min. Results in /home/claude/dmva_repro/output
